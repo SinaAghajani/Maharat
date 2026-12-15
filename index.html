@@ -1,0 +1,460 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#101827" />
+    <title>قهرمان مهارت | بازی آموزشی ورزش</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+
+    <header class="header">
+      <a class="brand" href="#">
+        <span class="brand-icon">🏆</span>
+        <span>قهرمان <strong>مهارت</strong></span>
+      </a>
+      <div class="header-tag">آموزش با بازی، یادگیری با هیجان!</div>
+    </header>
+
+    <main class="container">
+      <section class="profile-bar hidden" id="profileBar">
+        <div class="profile-bar-info">
+          <strong id="studentWelcome">دانش‌آموز</strong>
+          <span id="studentGrade">پایه تحصیلی</span>
+          <span id="dashboardProgress">۰ از ۶ مهارت تکمیل‌شده</span>
+          <div class="dashboard-progress-track">
+            <div id="dashboardProgressBar"></div>
+          </div>
+        </div>
+        <div class="profile-bar-actions">
+          <button class="outline-button" id="editProfileButton">
+            ویرایش مشخصات
+          </button>
+          <button class="outline-button" id="reportButton" disabled>
+            کارنامه پس از تکمیل ۶ مهارت فعال می‌شود
+          </button>
+        </div>
+      </section>
+
+      <section class="hero">
+        <div class="hero-content">
+          <span class="eyebrow">SPORTS LEARNING GAME</span>
+          <h1>آماده‌ای یک <span>قهرمان</span> بشی؟</h1>
+          <p>
+            ورزش مورد علاقه‌ات رو انتخاب کن، مهارت یاد بگیر، تمرین کن و قهرمان
+            شو!
+          </p>
+          <div class="hero-features">
+            <span>🎯 آموزش مهارت</span>
+            <span>⚡ تمرین جذاب</span>
+            <span>🏅 بازی و امتیاز</span>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-ball">🏀</div>
+          <div class="floating-ball ball-two">🏐</div>
+          <div class="floating-ball ball-three">🤾</div>
+          <div class="hero-circle"></div>
+        </div>
+      </section>
+
+      <section class="profile-section" id="profileSection">
+        <div class="section-heading">
+          <div>
+            <span class="section-label">شروع ماجراجویی</span>
+            <h2>مشخصات دانش‌آموز</h2>
+            <p>برای ذخیره پیشرفت و ساخت کارنامه، مشخصاتت را وارد کن.</p>
+          </div>
+        </div>
+        <form class="profile-form" id="profileForm">
+          <div class="form-field">
+            <label for="studentFullName">نام و نام خانوادگی</label>
+            <input
+              id="studentFullName"
+              type="text"
+              autocomplete="name"
+              placeholder="مثلاً علی رضایی"
+              required
+              maxlength="80"
+            />
+          </div>
+          <div class="form-field">
+            <label for="studentGradeSelect">پایه تحصیلی</label>
+            <select id="studentGradeSelect" required>
+              <option value="">پایه را انتخاب کن</option>
+              <option value="7">هفتم</option>
+              <option value="8">هشتم</option>
+              <option value="9">نهم</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="studentSchool">نام مدرسه</label>
+            <input
+              id="studentSchool"
+              type="text"
+              placeholder="نام مدرسه"
+              required
+              maxlength="100"
+            />
+          </div>
+          <div class="form-field">
+            <label for="studentAcademicYear">سال تحصیلی</label>
+            <input
+              id="studentAcademicYear"
+              type="text"
+              value="۱۴۰۵-۱۴۰۶"
+              placeholder="۱۴۰۵-۱۴۰۶"
+              required
+              maxlength="20"
+            />
+          </div>
+          <button
+            class="primary-button full-button profile-submit"
+            type="submit"
+          >
+            ثبت مشخصات و شروع یادگیری ←
+          </button>
+          <p class="storage-note">
+            اطلاعات و پیشرفتت روی همین مرورگر ذخیره می‌شود.
+          </p>
+        </form>
+      </section>
+
+      <section class="grade-section hidden" id="gradeSection">
+        <div class="section-heading">
+          <div>
+            <span class="section-label">مرحله اول</span>
+            <h2>پایه تحصیلی‌ات رو انتخاب کن</h2>
+            <p>برای شروع ماجراجویی، پایه خودت رو مشخص کن.</p>
+          </div>
+        </div>
+
+        <div class="grade-grid">
+          <button class="grade-card" data-grade="7">
+            <span class="grade-number">۰۷</span>
+            <span class="grade-emoji">🏀</span>
+            <span class="grade-name">پایه هفتم</span>
+            <span class="grade-desc">ماجراجویی بسکتبال</span>
+            <span class="grade-arrow">←</span>
+          </button>
+
+          <button class="grade-card" data-grade="8">
+            <span class="grade-number">۰۸</span>
+            <span class="grade-emoji">🏐</span>
+            <span class="grade-name">پایه هشتم</span>
+            <span class="grade-desc">ماجراجویی والیبال</span>
+            <span class="grade-arrow">←</span>
+          </button>
+
+          <button class="grade-card" data-grade="9">
+            <span class="grade-number">۰۹</span>
+            <span class="grade-emoji">🤾</span>
+            <span class="grade-name">پایه نهم</span>
+            <span class="grade-desc">ماجراجویی هندبال</span>
+            <span class="grade-arrow">←</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="sport-section hidden" id="sportSection">
+        <div class="section-heading">
+          <div>
+            <span class="section-label">مرحله دوم</span>
+            <h2 id="sportTitle">ورزش تو</h2>
+            <p>ورزش خودت رو انتخاب کن تا مهارت‌ها رو یاد بگیری.</p>
+          </div>
+          <button class="back-button" id="backButton">→ بازگشت</button>
+        </div>
+
+        <div class="sport-card" id="sportCard">
+          <div class="sport-image" id="sportEmoji">🏀</div>
+          <div class="sport-info">
+            <span class="sport-tag" id="sportGrade">پایه هفتم</span>
+            <h3 id="sportName">بسکتبال</h3>
+            <p id="sportDescription">
+              مهارت‌های پایه بسکتبال رو یاد بگیر و به یک بازیکن حرفه‌ای تبدیل
+              شو.
+            </p>
+            <button class="primary-button" id="startButton">
+              شروع یادگیری مهارت‌ها <span>←</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="skills-section hidden" id="skillsSection">
+        <div class="section-heading">
+          <div>
+            <span class="section-label">مرحله سوم</span>
+            <h2 id="skillsTitle">مهارت‌های ورزشی</h2>
+            <p>یک مهارت رو انتخاب کن و آموزش رو شروع کن.</p>
+            <p class="skills-progress-text" id="skillsProgressText"></p>
+          </div>
+          <button class="back-button" id="skillsBackButton">→ بازگشت</button>
+        </div>
+        <div class="skills-grid" id="skillsGrid"></div>
+      </section>
+
+      <section class="lesson-section hidden" id="lessonSection">
+        <div class="section-heading">
+          <div>
+            <span class="section-label">مرحله چهارم</span>
+            <h2 id="lessonTitle">آموزش مهارت</h2>
+            <p id="lessonSubtitle">یاد بگیر و تمرین کن!</p>
+          </div>
+          <button class="back-button" id="lessonBackButton">→ بازگشت</button>
+        </div>
+
+        <div class="lesson-card">
+          <div class="lesson-media">
+            <div class="media-placeholder" id="lessonMedia">
+              <span id="mediaEmoji">🏐</span>
+              <p>تصویر آموزشی مهارت</p>
+            </div>
+            <span class="media-label">آموزش حرکت</span>
+          </div>
+
+          <div class="lesson-content">
+            <span class="sport-tag" id="lessonSport">والیبال</span>
+            <h3 id="lessonName">پنجه بالای سر</h3>
+            <p id="lessonDescription"></p>
+
+            <div class="lesson-tips">
+              <h4>نکات مهم اجرای مهارت</h4>
+              <div id="lessonTips"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="steps-card">
+          <div class="step-heading">
+            <h3>چطور این مهارت رو اجرا کنیم؟</h3>
+            <span class="section-label">آموزش مرحله‌ای</span>
+          </div>
+          <div id="lessonSteps" class="lesson-steps"></div>
+        </div>
+
+        <div class="practice-card">
+          <div class="practice-icon">🎯</div>
+          <div class="practice-info">
+            <span class="section-label">چالش عملی</span>
+            <h3 id="practiceTitle">تمرین مهارت</h3>
+            <p id="practiceDescription"></p>
+          </div>
+
+          <div class="practice-counter">
+            <button id="decreasePractice" aria-label="کم کردن">−</button>
+            <strong id="practiceCount">۰</strong>
+            <button id="increasePractice" aria-label="اضافه کردن">+</button>
+          </div>
+
+          <div class="practice-progress">
+            <div class="progress-track">
+              <div id="practiceProgress"></div>
+            </div>
+            <span id="practiceStatus">هنوز تمرین رو شروع نکردی!</span>
+          </div>
+
+          <button
+            class="primary-button full-button"
+            id="completePractice"
+            disabled
+          >
+            ورود به بازی و آزمون ←
+          </button>
+        </div>
+      </section>
+
+      <section class="game-section hidden" id="gameSection">
+        <div class="section-heading">
+          <div>
+            <span class="section-label">مرحله پنجم</span>
+            <h2>چالش قهرمان پنجه 🎮</h2>
+            <p>زمان مناسب رو پیدا کن و توپ رو به هدف برسون!</p>
+          </div>
+          <button class="back-button" id="gameBackButton">→ بازگشت</button>
+        </div>
+
+        <div class="game-card">
+          <div class="game-header">
+            <div>
+              <span class="section-label">VOLLEYBALL CHALLENGE</span>
+              <h3>توپ رو هدایت کن!</h3>
+            </div>
+            <div class="game-lives" id="gameLives">🏐 🏐 🏐 🏐 🏐</div>
+          </div>
+
+          <div class="game-scoreboard">
+            <div>
+              <span>امتیاز</span>
+              <strong id="gameScore">۰</strong>
+            </div>
+            <div>
+              <span>فرصت</span>
+              <strong id="gameAttempt">۰ / ۵</strong>
+            </div>
+          </div>
+
+          <div class="game-arena" id="gameArena">
+            <div class="target-zone">
+              <span>🎯</span>
+              <small>منطقه هدف</small>
+            </div>
+
+            <div class="moving-ball" id="movingBall">🏐</div>
+
+            <div class="arena-instruction" id="arenaInstruction">
+              برای شروع آماده‌ای؟
+            </div>
+          </div>
+
+          <div class="game-controls" id="gameControls">
+            <p id="gameMessage">وقتی توپ وارد منطقه سبز شد، ضربه بزن!</p>
+
+            <button class="primary-button full-button" id="hitBallButton">
+              شروع بازی
+            </button>
+          </div>
+
+          <div class="game-result hidden" id="gameResult">
+            <div class="game-result-icon">🏆</div>
+            <h3 id="gameResultTitle">آفرین قهرمان!</h3>
+            <p id="gameResultText"></p>
+            <button class="primary-button full-button" id="continueToQuiz">
+              ورود به آزمون ←
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="quiz-section hidden" id="quizSection">
+        <div class="section-heading">
+          <div>
+            <span class="section-label">مرحله پنجم</span>
+            <h2>بازی و سنجش مهارت 🏆</h2>
+            <p>ببین چقدر از این مهارت یاد گرفتی!</p>
+          </div>
+          <button class="back-button" id="quizBackButton">→ بازگشت</button>
+        </div>
+
+        <div class="quiz-card" id="quizCard">
+          <div class="quiz-top">
+            <span id="quizNumber">سؤال ۱ از ۵</span>
+            <span id="quizScore">امتیاز: ۰</span>
+          </div>
+
+          <div class="quiz-progress-track">
+            <div id="quizProgress"></div>
+          </div>
+
+          <div class="quiz-game-icon" id="quizEmoji">🏐</div>
+          <h3 id="quizQuestion"></h3>
+          <div id="quizAnswers" class="quiz-answers"></div>
+          <p id="quizFeedback" class="quiz-feedback"></p>
+
+          <button class="primary-button full-button hidden" id="nextQuestion">
+            سؤال بعدی ←
+          </button>
+        </div>
+
+        <div class="result-card hidden" id="resultCard">
+          <div class="result-medal">🏆</div>
+          <h2 id="resultTitle">آفرین قهرمان!</h2>
+          <p id="resultDescription"></p>
+          <div class="result-score" id="resultScore">۰ از ۵</div>
+          <button class="primary-button full-button" id="returnSkills">
+            بازگشت به مهارت‌ها
+          </button>
+        </div>
+      </section>
+
+      <section class="report-section hidden" id="reportSection">
+        <div class="section-heading no-print">
+          <div>
+            <span class="section-label">پایان ماجراجویی</span>
+            <h2>کارنامه نهایی قهرمان 🏆</h2>
+            <p>گزارش عملکرد آموزشی و ورزشی دانش‌آموز</p>
+          </div>
+          <button class="back-button" id="reportBackButton">بازگشت</button>
+        </div>
+
+        <div class="report-paper" id="reportPaper">
+          <div class="report-heading">
+            <div class="report-emblem">🏆</div>
+            <div>
+              <h2>کارنامه قهرمان مهارت</h2>
+              <p>گزارش عملکرد درس تربیت‌بدنی</p>
+            </div>
+          </div>
+          <div class="report-meta">
+            <div>
+              <span>نام و نام خانوادگی</span
+              ><strong id="reportStudentName"></strong>
+            </div>
+            <div><span>نام مدرسه</span><strong id="reportSchool"></strong></div>
+            <div><span>پایه</span><strong id="reportGrade"></strong></div>
+            <div><span>سال تحصیلی</span><strong id="reportYear"></strong></div>
+            <div><span>ورزش</span><strong id="reportSport"></strong></div>
+            <div><span>تاریخ صدور</span><strong id="reportDate"></strong></div>
+          </div>
+          <h3 class="report-table-title">نتایج مهارت‌ها</h3>
+          <div class="report-table-wrap">
+            <table class="report-table">
+              <thead>
+                <tr>
+                  <th>مهارت</th>
+                  <th>وضعیت فعالیت‌ها</th>
+                  <th>امتیاز بازی</th>
+                  <th>نمره آزمون</th>
+                </tr>
+              </thead>
+              <tbody id="reportTableBody"></tbody>
+            </table>
+          </div>
+          <div class="report-summary">
+            <div>
+              <span>میانگین نمرات</span><strong id="reportAverage">۰</strong
+              ><small>از ۲۰</small>
+            </div>
+            <div>
+              <span>مهارت‌های تکمیل‌شده</span
+              ><strong id="reportCompleted">۶ از ۶</strong>
+            </div>
+          </div>
+          <p class="report-footer-text">
+            آفرین قهرمان! با تلاش و پشتکار، این مرحله را با موفقیت به پایان
+            رساندی.
+          </p>
+          <div class="report-signature">
+            <span>امضای دبیر تربیت‌بدنی</span><span>مهر مدرسه</span>
+          </div>
+        </div>
+        <button
+          class="primary-button full-button no-print"
+          id="printReportButton"
+        >
+          چاپ / ذخیره کارنامه به‌صورت PDF
+        </button>
+      </section>
+
+      <footer>
+        <span>🏆 قهرمان مهارت</span>
+        <span>یاد بگیر، تمرین کن، قهرمان شو!</span>
+        <span>کاری از زهره نیکجو</span>
+      </footer>
+    </main>
+
+    <script src="js/lessons.js"></script>
+    <script src="js/game.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
