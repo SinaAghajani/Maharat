@@ -40,3 +40,9 @@ desktop.ini
 *.tmp
 *.bak
 *.swp
+
+
+# Release signing keys
+*.jks
+*.keystore
+key.properties
