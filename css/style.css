@@ -1426,3 +1426,11 @@ footer {
     font-size: 2rem;
   }
 }
+.signature {
+  font-size: 9px;
+  opacity: 0.18;
+  letter-spacing: 3px;
+  margin-top: 5px;
+  direction: ltr;
+  user-select: none;
+}
