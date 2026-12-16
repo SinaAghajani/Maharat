@@ -265,38 +265,84 @@ function selectGrade(grade) {
 function showSkills() {
   const sport = sports[selectedGrade];
   const completion = getGradeCompletion();
+
   $("skillsTitle").textContent = `مهارت‌های ${sport.name}`;
   $("skillsProgressText").textContent =
     `${faNumber(completion.completed)} از ۶ مهارت کامل شده است`;
+
+  // نمایش کارت‌های مهارت
   $("skillsGrid").innerHTML = sport.skills
     .map((skill, index) => {
       const progress = appData.progress[`${selectedGrade}-${index}`];
+
       const done = Boolean(
         progress?.practiceCompleted &&
         progress?.game?.played &&
         progress?.quiz?.completed,
       );
+
       const parts = [
         progress?.practiceCompleted ? "تمرین ✓" : "تمرین —",
         progress?.game?.played ? "بازی ✓" : "بازی —",
         progress?.quiz?.completed ? "آزمون ✓" : "آزمون —",
       ].join(" | ");
+
       return `
-        <button class="skill-card ${done ? "skill-card-completed" : ""}" data-skill="${index}">
+        <button
+          class="skill-card ${done ? "skill-card-completed" : ""}"
+          data-skill="${index}"
+        >
           <span class="skill-icon">${skill[0]}</span>
           <h3>${skill[1]}</h3>
           <p>${skill[2]}</p>
-          <span class="skill-progress-label">${done ? "✓ تکمیل‌شده" : parts}</span>
+          <span class="skill-progress-label">
+            ${done ? "✓ تکمیل‌شده" : parts}
+          </span>
         </button>
       `;
     })
     .join("");
 
+  // اتصال کلیک به کارت‌های مهارت
   document.querySelectorAll(".skill-card").forEach((card) => {
-    card.addEventListener("click", () =>
-      openLesson(Number(card.dataset.skill)),
-    );
+    card.addEventListener("click", () => {
+      openLesson(Number(card.dataset.skill));
+    });
   });
+
+  // نمایش ویدئوی آزمون عملی زیر کارت‌های مهارت
+  const examVideo = examVideos?.[selectedGrade];
+  const examContainer = $("examVideoContainer");
+
+  if (examVideo && examVideo.video) {
+    examContainer.innerHTML = `
+      <div class="exam-video-card">
+        <div class="exam-video-header">
+          <div>
+            <span class="section-label">آزمون عملی</span>
+            <h3>${examVideo.title}</h3>
+            <p>${examVideo.description}</p>
+          </div>
+
+          <span class="exam-video-emoji">${examVideo.emoji}</span>
+        </div>
+
+        <div class="exam-video-player">
+          <video
+            controls
+            playsinline
+            preload="metadata"
+            class="exam-video-element"
+          >
+            <source src="${examVideo.video}" type="video/mp4">
+            مرورگر شما از پخش ویدئو پشتیبانی نمی‌کند.
+          </video>
+        </div>
+      </div>
+    `;
+  } else {
+    examContainer.innerHTML = "";
+  }
 
   updateDashboard();
   showSection(skillsSection);
@@ -340,16 +386,41 @@ function openLesson(index) {
   const media = $("lessonMedia");
   media.innerHTML = "";
 
-  if (lesson.media && lesson.mediaType === "aparat") {
+  if (lesson.media && lesson.mediaType === "local") {
     media.innerHTML = `
-      <div style="width:100%;aspect-ratio:16/9;position:relative;overflow:hidden;border-radius:16px;background:#000;">
-        <iframe src="https://www.aparat.com/video/video/embed/videohash/${lesson.media}/vt/frame"
-          title="آموزش ${lesson.name}" width="100%" height="100%" frameborder="0"
-          allowfullscreen webkitallowfullscreen mozallowfullscreen
-          style="position:absolute;inset:0;width:100%;height:100%;border:0;"></iframe>
-      </div>`;
+    <video
+      controls
+      playsinline
+      preload="metadata"
+      class="lesson-video"
+    >
+      <source src="${lesson.media}" type="video/mp4">
+      مرورگر شما از پخش ویدئو پشتیبانی نمی‌کند.
+    </video>
+  `;
+  } else if (lesson.media && lesson.mediaType === "aparat") {
+    media.innerHTML = `
+    <div style="width:100%;aspect-ratio:16/9;position:relative;overflow:hidden;border-radius:16px;background:#000;">
+      <iframe
+        src="https://www.aparat.com/video/video/embed/videohash/${lesson.media}/vt/frame"
+        title="آموزش ${lesson.name}"
+        width="100%"
+        height="100%"
+        frameborder="0"
+        allowfullscreen
+        webkitallowfullscreen
+        mozallowfullscreen
+        style="position:absolute;inset:0;width:100%;height:100%;border:0;"
+      ></iframe>
+    </div>
+  `;
   } else {
-    media.innerHTML = `<div class="media-placeholder"><span>${lesson.emoji}</span><p>ویدئوی آموزشی این مهارت به‌زودی اضافه می‌شود.</p></div>`;
+    media.innerHTML = `
+    <div class="media-placeholder">
+      <span>${lesson.emoji}</span>
+      <p>ویدئوی آموزشی این مهارت به‌زودی اضافه می‌شود.</p>
+    </div>
+  `;
   }
 
   showSection(lessonSection);
@@ -373,8 +444,8 @@ function updatePractice() {
       : `${faNumber(target - practiceCount)} تمرین دیگه مونده!`;
   $("completePractice").disabled = practiceCount < target;
   $("completePractice").textContent = skillProgress.game.played
-    ? "ورود دوباره به بازی و آزمون ←"
-    : "ورود به بازی و آزمون ←";
+    ? "ورود دوباره به بازی و آزمون  "
+    : "ورود به بازی و آزمون  ";
 }
 
 $("increasePractice").addEventListener("click", () => {
@@ -467,7 +538,7 @@ function selectAnswer(index) {
   $("nextQuestion").textContent =
     questionIndex === selectedLesson.questions.length - 1
       ? "مشاهده نتیجه 🏆"
-      : "سؤال بعدی ←";
+      : "سؤال بعدی  ";
 }
 
 function showResult() {

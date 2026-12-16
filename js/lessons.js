@@ -7,8 +7,8 @@ const lessons = {
     name: "دریبل بسکتبال",
     sport: "بسکتبال",
     emoji: "🏀",
-    media: "HjrL5",
-    mediaType: "aparat",
+    media: "assets/7/diribl-basketball.mp4",
+    mediaType: "local",
     description:
       "دریبل یکی از مهارت‌های اصلی بسکتبال است. بازیکن با ضربه‌های کنترل‌شده دست به توپ، آن را به زمین می‌زند و هم‌زمان حرکت می‌کند.",
     tips: [
@@ -87,8 +87,8 @@ const lessons = {
     name: "پاس سینه بسکتبال",
     sport: "بسکتبال",
     emoji: "🤝",
-    media: "zrx0p51",
-    mediaType: "aparat",
+    media: "assets/7/pass2dastonhead.mp4",
+    mediaType: "local",
     description:
       "پاس سینه یکی از مهم‌ترین روش‌های ارسال توپ در بسکتبال است. در این مهارت، توپ را با دو دست از مقابل سینه به سمت هم‌تیمی می‌فرستیم.",
     tips: [
@@ -161,8 +161,8 @@ const lessons = {
     name: "پاس زمینی بسکتبال",
     sport: "بسکتبال",
     emoji: "↘️",
-    media: "y78p0z4",
-    mediaType: "aparat",
+    media: "assets/7/pass-sineandzamini.mp4",
+    mediaType: "local",
     description:
       "در پاس زمینی، توپ پس از برخورد با زمین به سمت هم‌تیمی حرکت می‌کند. این پاس برای عبور دادن توپ از کنار یا زیر دست مدافع کاربرد دارد.",
     tips: [
@@ -241,8 +241,8 @@ const lessons = {
     name: "شوت بسکتبال",
     sport: "بسکتبال",
     emoji: "🎯",
-    media: "q21265j",
-    mediaType: "aparat",
+    media: "assets/7/shoot-basketball.mp4",
+    mediaType: "local",
     description:
       "شوت یا پرتاب به سبد، مهارتی برای کسب امتیاز در بسکتبال است. بازیکن باید توپ را با تمرکز و هماهنگی دست‌ها و پاها به سمت حلقه پرتاب کند.",
     tips: [
@@ -315,8 +315,8 @@ const lessons = {
     name: "دریافت توپ بسکتبال",
     sport: "بسکتبال",
     emoji: "🙌",
-    media: "f716lb1",
-    mediaType: "aparat",
+    media: "assets/7/daryaft-basketball.mp4",
+    mediaType: "local",
     description:
       "دریافت توپ یعنی کنترل توپ ارسالی از سوی هم‌تیمی. بازیکن باید با دست‌های آماده و هماهنگی چشم و دست، توپ را به‌درستی بگیرد.",
     tips: [
@@ -393,8 +393,8 @@ const lessons = {
     name: "حرکت با توپ بسکتبال",
     sport: "بسکتبال",
     emoji: "🏃",
-    media: "d0181eo",
-    mediaType: "aparat",
+    media: "assets/7/3gam-basketball.mp4",
+    mediaType: "local",
     description:
       "حرکت با توپ در بسکتبال یعنی جابه‌جایی در زمین همراه با دریبل و حفظ کنترل توپ. بازیکن باید بتواند هم‌زمان حرکت کند و توپ را در اختیار داشته باشد.",
     tips: [
@@ -481,8 +481,8 @@ const lessons = {
     name: "پنجه بالای سر",
     sport: "والیبال",
     emoji: "🏐",
-    media: "uq9lD",
-    mediaType: "aparat",
+    media: "assets/8/panjeh-valiball.mp4",
+    mediaType: "local",
     description:
       "پنجه یکی از مهارت‌های اصلی والیبال است. با استفاده از انگشتان دست، توپ را به سمت بالا یا هم‌تیمی خود هدایت می‌کنیم.",
     tips: [
@@ -553,8 +553,8 @@ const lessons = {
     name: "ساعد والیبال",
     sport: "والیبال",
     emoji: "💪",
-    media: "x17sjsn",
-    mediaType: "aparat",
+    media: "assets/8/maharat-saaEd-volliball.mp4",
+    mediaType: "local",
     description:
       "ساعد یکی از مهارت‌های مهم دریافت توپ در والیبال است. در این حرکت، توپ با سطح داخلی ساعدها کنترل و به سمت هم‌تیمی هدایت می‌شود.",
     tips: [
@@ -623,8 +623,8 @@ const lessons = {
     name: "سرویس والیبال",
     sport: "والیبال",
     emoji: "🎯",
-    media: "emfj8gt",
-    mediaType: "aparat",
+    media: "assets/8/servise-sadeh.mp4",
+    mediaType: "local",
     description:
       "سرویس حرکتی است که با آن بازی والیبال آغاز می‌شود. بازیکن توپ را از پشت خط انتهایی زمین به سمت زمین حریف ارسال می‌کند.",
     tips: [
@@ -706,8 +706,8 @@ const lessons = {
     name: "دریافت توپ والیبال",
     sport: "والیبال",
     emoji: "🏐",
-    media: "soBF8",
-    mediaType: "aparat",
+    media: "assets/8/panjeh-badivar.mp4",
+    mediaType: "local",
     description:
       "دریافت توپ به کنترل توپ ارسالی حریف یا هم‌تیمی گفته می‌شود. دریافت مناسب به تیم کمک می‌کند حمله منظم‌تری انجام دهد.",
     tips: [
@@ -785,8 +785,8 @@ const lessons = {
     name: "آبشار والیبال",
     sport: "والیبال",
     emoji: "🚀",
-    media: "k244n80",
-    mediaType: "aparat",
+    media: "assets/8/panjeh-valiball.mp4",
+    mediaType: "local",
     description:
       "آبشار یک حرکت تهاجمی در والیبال است. بازیکن با پرش و ضربه دست، توپ را با سرعت به سمت زمین حریف می‌فرستد.",
     tips: [
@@ -863,8 +863,8 @@ const lessons = {
     name: "دفاع روی تور والیبال",
     sport: "والیبال",
     emoji: "🛡️",
-    media: "z0386mm",
-    mediaType: "aparat",
+    media: "assets/8/panjeh-valiball.mp4",
+    mediaType: "local",
     description:
       "دفاع روی تور یا دفاع با دست‌ها، حرکتی برای جلوگیری از عبور توپ مهاجم حریف است. بازیکن با پرش و بالا بردن دست‌ها مقابل تور دفاع می‌کند.",
     tips: [
@@ -950,8 +950,8 @@ const lessons = {
     name: "پاس هندبال",
     sport: "هندبال",
     emoji: "🤾",
-    media: "h18w2g4",
-    mediaType: "aparat",
+    media: "assets/9/pass-boland.mp4",
+    mediaType: "local",
     description:
       "پاس یکی از مهارت‌های اصلی هندبال است. بازیکنان با ارسال توپ به یکدیگر، جریان بازی را حفظ می‌کنند و برای حمله آماده می‌شوند.",
     tips: [
@@ -1032,8 +1032,8 @@ const lessons = {
     name: "دریبل هندبال",
     sport: "هندبال",
     emoji: "🏃",
-    media: "k780e3a",
-    mediaType: "aparat",
+    media: "assets/9/diribl-handball.mp4",
+    mediaType: "local",
     description:
       "دریبل در هندبال به ضربه زدن توپ به زمین با یک دست و حرکت همراه آن گفته می‌شود. این مهارت به بازیکن کمک می‌کند توپ را در زمین جابه‌جا کند.",
     tips: [
@@ -1110,8 +1110,8 @@ const lessons = {
     name: "پرتاب هندبال",
     sport: "هندبال",
     emoji: "🎯",
-    media: "Ou3kz",
-    mediaType: "aparat",
+    media: "assets/9/shoot-sabet-handball.mp4",
+    mediaType: "local",
     description:
       "پرتاب یکی از مهارت‌های تهاجمی هندبال است. بازیکن با استفاده از قدرت و دقت دست، توپ را به سمت دروازه حریف ارسال می‌کند.",
     tips: [
@@ -1183,8 +1183,8 @@ const lessons = {
     name: "دریافت توپ هندبال",
     sport: "هندبال",
     emoji: "🙌",
-    media: "h18w2g4",
-    mediaType: "aparat",
+    media: "assets/9/maharat-dariaft-handball.mp4",
+    mediaType: "local",
     description:
       "دریافت توپ در هندبال یعنی گرفتن و کنترل توپ ارسالی از هم‌تیمی یا توپ برگشتی. دریافت صحیح باعث حفظ مالکیت توپ و ادامه حمله می‌شود.",
     tips: [
@@ -1260,8 +1260,8 @@ const lessons = {
     name: "گام‌های سه‌گانه هندبال",
     sport: "هندبال",
     emoji: "👣",
-    media: "gku5e01",
-    mediaType: "aparat",
+    media: "assets/9/shoot3gam-handball.mp4",
+    mediaType: "local",
     description:
       "در هندبال، بازیکنی که توپ را در اختیار دارد می‌تواند بدون دریبل کردن، حداکثر سه گام بردارد. رعایت این قانون برای حرکت صحیح با توپ ضروری است.",
     tips: [
@@ -1346,8 +1346,8 @@ const lessons = {
     name: "دفاع هندبال",
     sport: "هندبال",
     emoji: "🛡️",
-    media: "d92fwp5",
-    mediaType: "aparat",
+    media: "assets/9/pass-mochi.mp4",
+    mediaType: "local",
     description:
       "دفاع در هندبال مجموعه حرکت‌هایی است که بازیکنان برای جلوگیری از پیشروی حریف و کاهش فرصت گل‌زنی او انجام می‌دهند.",
     tips: [
@@ -1418,5 +1418,39 @@ const lessons = {
         explanation: "دفاع باید با رعایت قوانین و بدون تماس خطرناک انجام شود.",
       },
     ],
+  },
+};
+
+// ==========================================
+// ویدیوهای کلی آزمون (در انتهای فایل)
+// ==========================================
+
+const examVideos = {
+  7: {
+    title: "آزمون مهارت‌های بسکتبال - پایه هفتم",
+    sport: "بسکتبال",
+    emoji: "🏀",
+    video: "assets/7/exam/exam-basketball.mp4",
+    mediaType: "local",
+    description:
+      "در این ویدیو نحوه برگزاری آزمون مهارت‌های بسکتبال پایه هفتم نمایش داده می‌شود؛ شامل دریبل، پاس سینه، پاس زمینی، شوت، دریافت توپ و حرکت با توپ.",
+  },
+  8: {
+    title: "آزمون مهارت‌های والیبال - پایه هشتم",
+    sport: "والیبال",
+    emoji: "🏐",
+    video: "assets/8/exam/exam-valiball.mp4",
+    mediaType: "local",
+    description:
+      "در این ویدیو نحوه برگزاری آزمون مهارت‌های والیبال پایه هشتم نمایش داده می‌شود؛ شامل پنجه بالای سر، ساعد، سرویس ساده، دریافت توپ، آبشار و دفاع روی تور.",
+  },
+  9: {
+    title: "آزمون مهارت‌های هندبال - پایه نهم",
+    sport: "هندبال",
+    emoji: "🤾",
+    video: "assets/9/exam/exam-handball.mp4",
+    mediaType: "local",
+    description:
+      "در این ویدیو نحوه برگزاری آزمون مهارت‌های هندبال پایه نهم نمایش داده می‌شود؛ شامل دریبل، دریافت توپ، پاس بالای سر، پاس بلند، پاس مچی، شوت ثابت، شوت سه‌گام و دفاع.",
   },
 };
